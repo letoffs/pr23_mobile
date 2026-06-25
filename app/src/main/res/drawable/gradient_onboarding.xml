@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Градиент 1: синий -->
+    <item>
+        <shape>
+            <gradient
+                android:type="linear"
+                android:angle="135"
+                android:startColor="#A1CAFF"
+                android:centerColor="#4D9CFF"
+                android:endColor="#A1CAFF" />
+        </shape>
+    </item>
+
+    <!-- Градиент 2: бирюзовый -->
+    <item>
+        <shape>
+            <gradient
+                android:type="linear"
+                android:angle="135"
+                android:startColor="#74C8E4"
+                android:centerColor="#73D5BC"
+                android:endColor="#74C8E4" />
+        </shape>
+    </item>
+
+    <!-- Градиент 3: фиолетовый -->
+    <item>
+        <shape>
+            <gradient
+                android:type="linear"
+                android:angle="135"
+                android:startColor="#6269F0"
+                android:centerColor="#3740F5"
+                android:endColor="#6269F0" />
+        </shape>
+    </item>
+
+</layer-list>
